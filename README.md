@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="https://img.shields.io/github/stars/cn-ryw/git-setup-tutorial?style=social" alt="Stars">
-  <img src="https://img.shields.io/github/license/cn-ryw/git-setup-tutorial" alt="License">
-  <img src="https://img.shields.io/github/last-commit/cn-ryw/git-setup-tutorial" alt="Last Commit">
-  <img src="https://img.shields.io/github/languages/top/cn-ryw/git-setup-tutorial" alt="Top Language">
+  <img src="https://img.shields.io/github/stars/ryw-railway/git-setup-tutorial?style=social" alt="Stars">
+  <img src="https://img.shields.io/github/license/ryw-railway/git-setup-tutorial" alt="License">
+  <img src="https://img.shields.io/github/last-commit/ryw-railway/git-setup-tutorial" alt="Last Commit">
+  <img src="https://img.shields.io/github/languages/top/ryw-railway/git-setup-tutorial" alt="Top Language">
 </p>
 
 <h1 align="center">Git 从零到精通：安装、配置与 GitHub 上传完全指南</h1>
@@ -445,5 +445,5 @@ gh pr create --title "标题" --body "内容"      # 创建 Pull Request
 </p>
 
 <p align="center">
-  <sub>Made with ❤️ by <a href="https://github.com/cn-ryw">cn-ryw</a></sub>
+  <sub>Made with ❤️ by <a href="https://github.com/ryw-railway">ryw-railway</a></sub>
 </p>
